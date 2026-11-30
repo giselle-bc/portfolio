@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Giselle 👋
 
-**(Your major) student · Future data analyst**
+**Business Analytics student · Future Data Analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I am studying Business Analytics with a concentration in Finance. I enjoy helping others, including analyzing data and creating visuals to help them understand it and make better decisions. I want to be a data analyst in the future. 
 
 ## My skills
 
@@ -16,10 +16,10 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
+| Excel | 4 |
+| Python | 3 |
+| Data visualization | 3 |
+| Machine learning | 2 |
 | Presenting to a team | 3 |
 
 ## My projects
